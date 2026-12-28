@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/JanWelker/githubbuddy/compare/v0.5.0...v0.5.1) (2026-12-28)
+
+
+### Documentation
+
+* use AGENTS.md for shared project guidance ([#63](https://github.com/JanWelker/githubbuddy/issues/63)) ([8d20675](https://github.com/JanWelker/githubbuddy/commit/8d20675330d97c8311b988d424d1cf63a25dd30f))
+
 ## [0.5.0](https://github.com/JanWelker/githubbuddy/compare/v0.4.0...v0.5.0) (2026-10-28)
 
 
