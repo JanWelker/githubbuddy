@@ -44,7 +44,7 @@ What each scope grants (verbatim from <https://docs.github.com/en/apps/oauth-app
 - **`repo`** — "Grants full access to public and private repositories including read and write access to code, commit statuses, repository invitations, collaborators, deployment statuses, and repository webhooks." Only read endpoints are actually used (repo listing, pulls, issues) but `repo` is the smallest classic scope that covers reading them in private repos.
 - **`public_repo`** — "Limits access to public repositories. That includes read/write access to code, commit statuses, repository projects, collaborators, and deployment statuses for public repositories and organizations." Sufficient if you only need PR data from public repos.
 
-When you add a feature that hits a new endpoint, add a row in the same change — see `CLAUDE.md`.
+When you add a feature that hits a new endpoint, add a row in the same change — see `AGENTS.md`.
 
 ## Usage
 
