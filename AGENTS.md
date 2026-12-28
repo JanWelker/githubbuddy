@@ -1,8 +1,4 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
-## What this is
+# GitHubBuddy
 
 `gb` — a personal CLI for the user's daily GitHub chores. New features will be added over time as subcommands grouped by area (e.g. `gb notifications ...`).
 
